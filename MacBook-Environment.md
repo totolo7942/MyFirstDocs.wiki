@@ -32,6 +32,12 @@ vi ~/.gitconfig
 ## language for jvm version control
 https://get-coursier.io/
 
+## zshell 
+* brew install zsh 
+* chsh -s /usr/local/bin/zsh
+* sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+* (brew tap homebrew/cask-fonts) - brew install font-fira-code
+
 
 ***
 

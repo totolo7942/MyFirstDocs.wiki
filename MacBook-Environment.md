@@ -1,4 +1,4 @@
-# local-pc to public url
+# local-pc to public access
 
 ## ngrok 
 

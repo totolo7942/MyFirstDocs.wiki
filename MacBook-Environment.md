@@ -29,6 +29,13 @@ vi ~/.gitconfig
     diffFilter = delta --color-only
 ```
 
+mkdir -p ~/.my-dot-file
+```
+echo 'if [ -f ~/.my-dot-file/.all_my_rc ]; then
+  . ~/.my-dot-file/.all_my_rc
+fi' >> ~/.zshrc
+```
+
 ## language for jvm version control
 https://get-coursier.io/
 
@@ -37,6 +44,8 @@ https://get-coursier.io/
 * chsh -s /usr/local/bin/zsh
 * sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 * (brew tap homebrew/cask-fonts) - brew install font-fira-code
+* brew install font-cascadia-code-pl
+* brew install font-jetbrains-mono
 
 
 ***

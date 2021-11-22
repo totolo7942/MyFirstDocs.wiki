@@ -12,12 +12,27 @@
 
 ## localtunnel 
 
+## git delta
+* https://github.com/dandavison/delta
+vi ~/.gitconfig
+
+```
+[pager]
+    diff = delta
+    show = delta
+    log = delta
+    blame = delta
+    reflog = delta
+
+[interactive]
+    diffFilter = delta --color-only
+```
 
 ***
 
-# Online Mongodb Server
+# Mongodb Server
 * https://cloud.mongodb.com/v2/615f83c736984a1c60c3b897#clusters
 * https://cloud.mongodb.com/v2#/org/615f83c621ddbd52cb03fe04/
 
-*** 
+
 

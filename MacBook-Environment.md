@@ -41,7 +41,7 @@ echo 'if [ -f ~/.my-dot-file/.all_my_rc ]; then
 fi' >> ~/.zshrc
 ```
 
-## language for jvm version control
+## language for jvm version management
 https://get-coursier.io/
 
 ## zshell 

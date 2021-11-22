@@ -1,4 +1,9 @@
-# local-pc to public access
+
+# local-pc to public access 
+
+## JDK 
+* https://adoptium.net/?variant=openjdk11 - not jdk 15 long term support(LTS) not jre(use jlink) - eclipse
+* https://docs.aws.amazon.com/corretto/
 
 ## ngrok : https://ngrok.com/
 

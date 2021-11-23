@@ -17,6 +17,10 @@
 
 ## localtunnel 
 
+## terminal colorful exa
+brew install exa 
+
+
 ## git delta
 brew install git-delta
 * https://github.com/dandavison/delta

@@ -18,6 +18,7 @@
 ## localtunnel 
 
 ## git delta
+brew install git-delta
 * https://github.com/dandavison/delta
 
 vi ~/.gitconfig

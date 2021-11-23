@@ -92,6 +92,8 @@ https://get-coursier.io/
 * brew install font-cascadia-code-pl
 * brew install font-jetbrains-mono
 
+## grex
+brew install grex
 
 ***
 

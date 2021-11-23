@@ -19,6 +19,11 @@
 
 ## terminal colorful exa
 brew install exa 
+
+font install
+brew tap homebrew/cask-fonts
+brew install --cask font-hack-nerd-font
+
 ```
 if type exa >/dev/null 2>&1; then
   alias ls0='command ls -G'

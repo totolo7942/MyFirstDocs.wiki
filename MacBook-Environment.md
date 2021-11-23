@@ -21,8 +21,13 @@
 brew install exa 
 
 font install
+```
+cd ~/Library/Fonts && curl -fLo "Droid Sans Mono for Powerline Nerd Font Complete.otf" https://github.com/ryanoasis/nerd-fonts/raw/master/patched-fonts/DroidSansMono/complete/Droid%20Sans%20Mono%20Nerd%20Font%20Complete.otf
+
 brew tap homebrew/cask-fonts
 brew install --cask font-hack-nerd-font
+
+```
 
 ```
 if type exa >/dev/null 2>&1; then

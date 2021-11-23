@@ -95,12 +95,14 @@ https://get-coursier.io/
 ## grex
 정규식 자동으로 만들어주기 👍 
 brew install grex
-₩₩₩
+
+```
 $ grex a b c
 ^[a-c]$
 $ grex "this is apple" "this is banana"
 ^this is (?:banana|apple)$
-₩₩₩
+```
+
 
 ***
 

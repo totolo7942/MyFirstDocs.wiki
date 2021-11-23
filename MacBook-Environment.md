@@ -19,7 +19,18 @@
 
 ## terminal colorful exa
 brew install exa 
-
+```
+if type exa >/dev/null 2>&1; then
+  alias ls0='command ls -G'
+  alias ll0='ls0 -l'
+  alias l0='ls0 -al'
+  alias ls='exa'
+  alias ll='ls --color-scale -lh'
+  alias l='ls --color-scale -lah'
+else
+  alias ls='ls -G'
+fi
+```
 
 ## git delta
 brew install git-delta

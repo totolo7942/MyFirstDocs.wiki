@@ -16,6 +16,13 @@
 
 
 ## localtunnel 
+https://github.com/localtunnel/localtunnel
+
+--subdomain request a named subdomain on the localtunnel server (default is random characters)
+--local-host proxy to a hostname other than localhost
+```
+PORT=3000 lt
+```
 
 ## terminal colorful exa
 brew install exa 
